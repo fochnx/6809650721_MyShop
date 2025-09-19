@@ -120,3 +120,11 @@ ul{
 .menubar-items.back-home {
     margin-top: 30px;
 }
+.productcate{
+    body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+}
